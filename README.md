@@ -2,6 +2,12 @@
 关键词：STAR法则、职业采访、面试准备、JD匹配、简历定制、Claude Skill、求职。
 一个用于求职的Skill：像资深猎头/深度采访记者一样，用STAR法则挖掘求职者的真实职业经历，并在过程中主动核实数字、拒绝编造好看但站不住脚的成果，最终产出一份“经得起面试官追问”的经历素材库，再对照目标岗位JD做匹配度分析和定制简历。
 
+## 下载
+
+- **Claude 直接安装**：到 [Releases](https://github.com/Diga-Wang/STAR-career-interviewer/releases) 下载 `star-career-interviewer.skill`
+- **任意 AI 粘贴即用**：下载 `star-career-interviewer-full.md`（单文件全量版）
+- **看源码 / 二次开发**：下载 `star-career-interviewer-source.zip`，或直接 clone 本仓库
+
 ## 这个Skill解决什么问题
 
 大部分“AI写简历”工具的思路是：让AI把你的经历“包装”得更好看，往往会鼓励使用夸张、凑整的数字（“效率提升50%”“带领团队突破200%增长”），这些数字一旦被面试官追问来源，很容易露馅。
@@ -30,7 +36,7 @@
 将本仓库整个 star-career-interviewer/ 文件夹放入Claude Code读取 Skill 的目录（具体路径请参考 Claude Code 官方文档），或直接 git clone 本仓库到该目录下。
 
 ```bash
-git clone https://github.com/<你的用户名>/star-career-interviewer.git
+git clone https://github.com/Diga-Wang/STAR-career-interviewer.git
 ```
 
 ### 方式三：直接粘贴使用（无需安装）
